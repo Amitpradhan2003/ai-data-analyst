@@ -1,0 +1,12 @@
+DATA_AL/
+backend/venv/
+venv/
+__pycache__/
+*.pyc
+frontend/node_modules/
+frontend/dist/
+.env
+backend/.env
+frontend/.env
+frontend/.env.local
+frontend/.env.production
