@@ -1,7 +1,7 @@
 # AI Data Analyst
 
-**Developed by:** LALIT KUMAR  
-**LinkedIn:** [Lalit Kumar Mahanta](https://www.linkedin.com/in/lalit-kumar-mahanta/)  
+**Developed by:** Amit Kumar Pradhan  
+**LinkedIn:** [Amit Kumar Pradhan](www.linkedin.com/in/amit-pradhan-7a4147277)  
 **Mentor:** Nallagoni Omkar  
 **Mentor LinkedIn:** [Nallagoni Omkar](https://www.linkedin.com/in/nallagoni-omkar-783271188/)
 
